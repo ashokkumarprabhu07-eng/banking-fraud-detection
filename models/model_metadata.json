@@ -1,0 +1,33 @@
+{
+  "best_model_name": "Logistic Regression",
+  "feature_cols_num": [
+    "amount",
+    "avg_amount_30d",
+    "amount_to_avg_ratio",
+    "amount_to_balance_ratio",
+    "customer_age",
+    "account_tenure_months",
+    "account_balance",
+    "distance_from_home_km",
+    "transactions_last_24h",
+    "failed_pin_attempts",
+    "hour",
+    "is_weekend",
+    "is_late_night",
+    "is_international",
+    "is_new_device",
+    "high_risk_country",
+    "high_risk_merchant"
+  ],
+  "feature_cols_cat": [
+    "transaction_type",
+    "merchant_category",
+    "channel",
+    "card_type",
+    "country",
+    "device_type"
+  ],
+  "train_size": 9000,
+  "test_size": 3000,
+  "test_fraud_count": 205
+}

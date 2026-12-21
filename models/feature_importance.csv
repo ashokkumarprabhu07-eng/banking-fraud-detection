@@ -1,0 +1,56 @@
+Feature,Importance
+transactions_last_24h,0.17944972354006344
+amount_to_avg_ratio,0.15605250495569764
+amount,0.08288925944921176
+distance_from_home_km,0.06656192374956287
+failed_pin_attempts,0.05853350860789601
+amount_to_balance_ratio,0.05115925437217105
+high_risk_merchant,0.04461734080896372
+avg_amount_30d,0.04310492021306568
+account_tenure_months,0.03866405212690175
+account_balance,0.03404950826343498
+is_international,0.028656655353721194
+customer_age,0.028186751469260307
+hour,0.02748224515079036
+is_new_device,0.01772347206517744
+merchant_category_Electronics,0.008728547439327224
+high_risk_country,0.008342638490404142
+is_weekend,0.005468428507893859
+merchant_category_Groceries,0.005260213798103687
+device_type_POS Terminal,0.00525756578754245
+country_India,0.005058614242858453
+merchant_category_Luxury Goods,0.005006135787271313
+card_type_Debit,0.004981343399753996
+merchant_category_Travel,0.004977477377595297
+card_type_Credit,0.00483885851692875
+transaction_type_Online,0.004418778772668297
+channel_Web,0.004319680040276296
+merchant_category_Dining,0.004265795329009008
+channel_Mobile,0.003924442430738999
+transaction_type_POS,0.0038672428278636456
+transaction_type_Mobile App,0.0037371067711710264
+country_USA,0.0037018562613969925
+device_type_Mobile Android,0.003627205504248803
+channel_Card Present,0.0036144456325318463
+country_Russia,0.0036011649166249344
+device_type_Mobile iOS,0.0035147148644976657
+merchant_category_Crypto/Exchange,0.0030213279433667496
+country_UK,0.002976053400260479
+is_late_night,0.0028845708945729296
+device_type_ATM Machine,0.002713246582534394
+device_type_Desktop Web,0.0026655988979161927
+merchant_category_Healthcare,0.002664126710774617
+merchant_category_Fuel,0.0025261506596322533
+merchant_category_Utilities,0.0024016607887902565
+country_Germany,0.0022633319177679835
+country_Singapore,0.002130001084064547
+merchant_category_Gaming,0.002111153304419076
+transaction_type_UPI/Instant,0.002008659391173096
+transaction_type_Wire Transfer,0.001896036361282797
+channel_Card Not Present,0.0016924595564026183
+channel_Branch/ATM,0.001673898750618074
+country_Nigeria,0.0016244706112142416
+card_type_Prepaid,0.0014719546836095704
+country_UAE,0.0013205651211776461
+transaction_type_ATM,0.0012184207055697261
+country_Brazil,0.0010929358102280925

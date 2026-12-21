@@ -1,0 +1,251 @@
+amount,avg_amount_30d,amount_to_avg_ratio,amount_to_balance_ratio,customer_age,account_tenure_months,account_balance,distance_from_home_km,transactions_last_24h,failed_pin_attempts,hour,is_weekend,is_late_night,is_international,is_new_device,high_risk_country,high_risk_merchant,transaction_type,merchant_category,channel,card_type,country,device_type,actual_fraud,fraud_probability,predicted_fraud
+1778.93,38.97,45.649,0.3877,26,12,4588.89,10.11,8,0,12,0,0,0,1,0,1,UPI/Instant,Crypto/Exchange,Mobile,Credit,India,Mobile iOS,1,1.0,1
+4244.45,128.81,32.951,0.9087,20,43,4670.74,3.73,2,0,11,1,0,0,0,0,0,POS,Healthcare,Card Present,Debit,UK,POS Terminal,0,1.0,1
+4244.45,169.44,25.05,0.7921,32,27,5358.2,31.01,6,1,7,0,0,0,0,0,0,POS,Groceries,Card Present,Credit,India,POS Terminal,0,1.0,1
+2838.74,91.8,30.923,0.5278,46,48,5378.53,834.42,3,0,0,0,1,1,0,0,1,POS,Luxury Goods,Card Present,Credit,Germany,POS Terminal,1,1.0,1
+1141.9,78.07,14.627,0.7149,50,16,1597.25,7.05,9,4,6,0,0,0,0,0,0,POS,Travel,Card Present,Credit,UAE,POS Terminal,1,0.9999,1
+2553.69,102.64,24.88,1.7082,40,63,1494.99,4.23,5,0,2,0,1,0,0,0,0,POS,Travel,Card Present,Prepaid,Germany,POS Terminal,1,0.9999,1
+4244.45,260.93,16.267,0.5671,47,3,7483.94,873.22,5,0,19,0,0,1,0,1,1,POS,Crypto/Exchange,Card Present,Credit,Nigeria,POS Terminal,1,0.9998,1
+681.6,47.81,14.256,0.0349,33,45,19518.02,47.27,9,0,16,0,0,0,1,0,1,ATM,Luxury Goods,Branch/ATM,Credit,Germany,ATM Machine,1,0.9997,1
+543.83,124.73,4.36,0.0866,41,30,6282.37,2555.96,8,4,16,0,0,1,1,0,1,Online,Luxury Goods,Web,Debit,UK,Desktop Web,1,0.9996,1
+1718.24,113.75,15.105,0.1688,24,39,10176.36,750.48,6,0,16,0,0,1,0,0,1,UPI/Instant,Crypto/Exchange,Mobile,Credit,Singapore,POS Terminal,1,0.9995,1
+2096.37,162.43,12.906,0.1006,48,24,20837.83,3.67,8,0,4,1,1,0,0,0,1,UPI/Instant,Electronics,Mobile,Debit,India,POS Terminal,1,0.9995,1
+1201.47,142.6,8.425,0.0242,39,33,49661.78,3.67,7,4,12,0,0,0,1,0,0,Online,Travel,Web,Debit,USA,POS Terminal,1,0.9994,1
+578.2,36.01,16.057,0.1356,41,27,4264.17,11.23,5,0,23,1,0,0,1,0,1,Mobile App,Electronics,Mobile,Credit,India,Mobile Android,1,0.9991,1
+190.84,42.01,4.543,0.0062,65,101,30780.69,6.2,11,4,15,0,0,0,0,0,0,Mobile App,Healthcare,Mobile,Credit,USA,Mobile iOS,1,0.9991,1
+92.6,63.78,1.452,0.0015,42,145,63069.46,4226.43,8,4,11,0,0,1,1,1,0,Online,Healthcare,Web,Debit,Russia,Mobile Android,1,0.9991,1
+3083.87,216.02,14.276,0.1978,45,7,15594.35,39.25,6,0,18,0,0,0,0,0,1,Online,Electronics,Web,Debit,UAE,Mobile iOS,1,0.999,1
+1031.78,89.33,11.55,0.0889,41,38,11612.18,2.65,8,0,0,0,1,0,0,0,1,Online,Electronics,Web,Debit,Germany,Desktop Web,1,0.9987,1
+1787.12,180.63,9.894,0.1837,27,58,9729.03,8.41,3,3,4,1,1,0,1,0,0,Online,Travel,Web,Credit,India,Mobile iOS,1,0.9973,1
+397.26,149.04,2.665,0.2877,23,9,1380.68,3.1,11,1,16,0,0,0,1,0,1,UPI/Instant,Electronics,Mobile,Debit,India,POS Terminal,1,0.9961,1
+1470.47,244.1,6.024,0.3596,46,7,4088.76,1986.75,6,0,6,0,0,1,0,1,1,Online,Electronics,Web,Prepaid,Russia,POS Terminal,1,0.9956,1
+166.77,59.48,2.804,0.0333,49,36,5002.33,1439.59,10,2,12,0,0,1,0,1,0,Mobile App,Groceries,Mobile,Debit,Nigeria,Mobile Android,1,0.9955,1
+147.07,37.28,3.945,0.1203,38,64,1222.14,1498.88,9,0,4,0,1,1,0,0,1,Mobile App,Electronics,Mobile,Prepaid,India,POS Terminal,1,0.9954,1
+1516.29,281.8,5.381,0.3173,20,99,4778.25,1104.13,9,1,18,0,0,1,0,0,1,POS,Luxury Goods,Card Present,Debit,Germany,POS Terminal,1,0.9951,1
+146.72,93.8,1.564,0.0291,49,23,5043.58,1.33,11,4,10,0,0,0,0,0,0,Online,Dining,Web,Credit,India,ATM Machine,1,0.9951,1
+744.14,89.94,8.274,0.4043,28,1,1840.58,9.91,8,0,6,0,0,0,1,0,1,POS,Electronics,Card Present,Debit,USA,POS Terminal,1,0.995,1
+505.08,59.96,8.424,0.0457,29,65,11054.32,11.66,7,1,16,0,0,0,0,0,1,Online,Electronics,Web,Credit,Singapore,POS Terminal,1,0.9949,1
+35.7,22.62,1.578,0.0111,78,63,3204.65,9.11,7,4,4,1,1,0,1,0,0,Mobile App,Fuel,Mobile,Credit,India,Mobile iOS,1,0.9943,1
+144.99,67.69,2.142,0.0823,48,32,1761.94,327.72,7,0,10,0,0,1,1,1,1,Online,Electronics,Web,Credit,Nigeria,POS Terminal,0,0.9942,1
+1265.5,91.65,13.808,0.1728,35,106,7324.28,23.26,4,1,5,1,0,0,1,0,0,Online,Travel,Web,Debit,Germany,Mobile Android,1,0.9937,1
+236.73,44.01,5.379,0.068,46,7,3479.32,8.13,8,1,23,0,0,0,1,0,1,Online,Electronics,Web,Credit,UK,Desktop Web,1,0.9923,1
+199.37,56.51,3.528,0.1438,54,2,1386.64,3034.48,8,0,16,0,0,1,1,1,1,POS,Electronics,Card Present,Debit,Brazil,POS Terminal,1,0.9923,1
+215.07,62.43,3.445,0.038,65,30,5666.4,1860.49,9,0,12,0,0,1,0,1,1,POS,Electronics,Card Present,Debit,Russia,POS Terminal,1,0.9918,1
+2374.14,385.07,6.165,0.7113,37,46,3337.58,3.73,8,0,10,0,0,0,1,0,1,Online,Crypto/Exchange,Web,Credit,India,Mobile Android,1,0.9912,1
+334.22,93.92,3.559,0.0908,48,11,3681.63,2206.08,10,0,18,0,0,1,0,0,1,POS,Gaming,Card Present,Credit,USA,POS Terminal,1,0.9911,1
+244.08,43.29,5.638,0.0879,41,27,2775.68,3.4,10,2,21,0,0,0,0,0,0,Online,Travel,Web,Prepaid,India,Mobile iOS,1,0.9911,1
+457.87,56.03,8.172,0.0351,56,15,13056.2,2663.54,4,1,8,0,0,1,0,0,1,Online,Electronics,Web,Credit,USA,Mobile Android,1,0.991,1
+333.87,70.63,4.727,0.0344,41,17,9713.48,701.99,6,0,10,0,0,1,1,1,1,POS,Luxury Goods,Card Present,Debit,Russia,POS Terminal,1,0.9906,1
+1228.21,95.45,12.868,0.0675,44,1,18194.15,38.68,3,2,21,0,0,0,1,0,0,ATM,Travel,Branch/ATM,Debit,Singapore,ATM Machine,0,0.9897,1
+3010.91,339.08,8.88,1.034,35,15,2911.85,8.98,2,4,16,0,0,0,0,0,1,POS,Crypto/Exchange,Card Present,Prepaid,India,POS Terminal,1,0.9885,1
+177.0,120.05,1.474,0.0107,26,27,16480.96,16.79,8,4,14,0,0,0,0,0,1,Mobile App,Electronics,Mobile,Prepaid,USA,Mobile Android,1,0.9883,1
+359.72,45.4,7.923,0.0459,28,14,7842.55,2158.67,5,0,15,1,0,1,0,1,1,ATM,Electronics,Branch/ATM,Debit,Russia,ATM Machine,0,0.9883,1
+132.89,71.01,1.871,0.0577,44,5,2304.03,1037.82,6,0,16,0,0,1,1,1,1,Online,Electronics,Web,Credit,Brazil,POS Terminal,1,0.9876,1
+721.79,134.64,5.361,0.2418,18,7,2984.66,1166.11,8,0,14,0,0,1,0,0,1,POS,Electronics,Card Present,Debit,USA,POS Terminal,1,0.9872,1
+1033.16,157.25,6.57,0.1043,18,17,9904.29,1191.31,5,1,6,0,0,1,0,0,1,UPI/Instant,Electronics,Mobile,Credit,Singapore,Mobile iOS,0,0.9859,1
+768.53,88.02,8.731,0.0769,52,37,9988.14,12.35,9,0,12,0,0,0,0,0,1,POS,Crypto/Exchange,Card Present,Debit,India,POS Terminal,1,0.9851,1
+436.03,72.22,6.038,0.2731,41,55,1596.52,2925.43,4,3,23,0,0,1,0,0,0,Mobile App,Groceries,Mobile,Debit,USA,Mobile iOS,1,0.9838,1
+81.82,69.07,1.185,0.0118,43,179,6944.96,899.29,8,3,10,0,0,1,0,0,0,Online,Fuel,Web,Credit,USA,Mobile Android,1,0.9826,1
+273.03,58.89,4.636,0.2193,41,34,1244.79,82.06,12,0,17,1,0,0,1,0,0,Mobile App,Fuel,Mobile,Credit,UK,Desktop Web,1,0.9809,1
+58.48,49.49,1.182,0.0743,18,3,787.06,9.9,8,4,18,1,0,0,0,0,0,Mobile App,Healthcare,Mobile,Credit,USA,Mobile Android,0,0.9808,1
+117.08,42.12,2.78,0.0839,38,54,1395.51,3424.21,6,1,0,0,1,1,0,0,1,Online,Electronics,Web,Credit,USA,Desktop Web,1,0.9796,1
+12.04,45.17,0.267,0.0007,63,87,16617.46,2569.3,9,1,22,0,0,1,1,0,0,ATM,Utilities,Branch/ATM,Credit,Germany,ATM Machine,1,0.9789,1
+181.17,99.65,1.818,0.0073,28,86,24730.72,13.35,7,4,15,1,0,0,1,0,1,UPI/Instant,Crypto/Exchange,Mobile,Debit,UK,Desktop Web,1,0.9775,1
+1225.64,162.55,7.54,0.3932,48,1,3117.31,1792.09,5,0,17,1,0,1,0,0,1,Wire Transfer,Crypto/Exchange,Card Not Present,Debit,India,Desktop Web,1,0.9768,1
+312.4,126.92,2.461,0.045,21,13,6945.34,1.59,9,2,7,0,0,0,0,0,1,POS,Electronics,Card Present,Credit,Germany,POS Terminal,1,0.9763,1
+122.73,73.49,1.67,0.0374,32,137,3277.98,5634.64,9,1,14,0,0,1,1,0,0,Wire Transfer,Travel,Card Not Present,Credit,USA,Mobile iOS,1,0.9757,1
+124.03,61.91,2.003,0.0352,33,52,3522.15,25.35,9,3,9,1,0,0,0,0,0,UPI/Instant,Utilities,Mobile,Debit,Germany,Mobile Android,1,0.9723,1
+141.64,69.89,2.027,0.057,31,102,2485.86,1.06,9,1,12,0,0,0,1,0,1,Online,Luxury Goods,Web,Debit,India,Desktop Web,1,0.9716,1
+530.48,97.53,5.439,0.0041,41,20,130626.13,2540.85,5,0,14,0,0,1,1,1,0,Online,Utilities,Web,Debit,Brazil,Mobile Android,1,0.9694,1
+1064.1,237.94,4.472,0.1959,41,33,5431.74,17.54,7,4,9,0,0,0,0,0,0,Wire Transfer,Travel,Card Not Present,Credit,UK,Desktop Web,1,0.9687,1
+47.39,14.38,3.296,0.1206,32,92,392.83,21.14,7,2,15,0,0,0,0,0,1,Wire Transfer,Gaming,Card Not Present,Credit,Germany,Desktop Web,1,0.9675,1
+162.84,114.32,1.424,0.0459,35,34,3551.31,9.59,6,4,12,1,0,0,0,0,1,ATM,Electronics,Branch/ATM,Prepaid,Germany,ATM Machine,1,0.9672,1
+71.33,22.01,3.241,0.0153,41,59,4656.94,4.12,8,0,23,1,0,0,1,0,1,POS,Electronics,Card Present,Credit,USA,POS Terminal,0,0.9646,1
+191.04,50.85,3.757,0.2127,44,18,898.15,7.53,6,0,1,0,1,0,1,0,1,Online,Electronics,Web,Credit,UK,Mobile Android,1,0.9644,1
+547.91,65.68,8.342,0.0789,43,179,6944.96,2206.8,4,0,17,0,0,1,0,1,1,Mobile App,Electronics,Mobile,Credit,Brazil,Mobile Android,1,0.9644,1
+473.82,51.36,9.225,0.1449,40,9,3270.74,17.31,3,0,21,0,0,0,1,0,1,Online,Luxury Goods,Web,Debit,Germany,Mobile Android,1,0.964,1
+244.01,25.47,9.58,0.0425,47,22,5743.73,32.06,1,2,1,1,1,0,0,0,1,Mobile App,Electronics,Mobile,Debit,India,Mobile Android,1,0.9633,1
+483.97,179.27,2.7,0.1976,42,9,2449.24,8.94,5,3,20,0,0,0,0,0,1,Online,Electronics,Web,Debit,UAE,Mobile iOS,1,0.9626,1
+2038.82,317.42,6.423,1.4078,49,66,1448.24,10.0,6,0,16,0,0,0,0,0,1,Online,Luxury Goods,Web,Credit,Germany,POS Terminal,0,0.962,1
+710.78,73.69,9.646,0.0308,46,132,23102.07,5.85,4,2,9,1,0,0,1,0,0,ATM,Travel,Branch/ATM,Debit,India,ATM Machine,1,0.9609,1
+111.07,22.45,4.947,0.002,37,104,55248.16,17.91,10,0,12,0,0,0,1,0,0,Online,Travel,Web,Debit,UK,POS Terminal,1,0.9604,1
+814.49,95.15,8.56,0.0894,62,34,9106.69,25.01,4,0,3,0,1,0,0,0,1,Online,Electronics,Web,Credit,India,ATM Machine,0,0.96,1
+110.94,75.9,1.462,0.0254,44,33,4366.56,4.1,8,1,3,1,1,0,1,0,0,Wire Transfer,Travel,Card Not Present,Debit,USA,Mobile Android,1,0.9584,1
+316.58,24.76,12.786,0.0272,42,40,11644.49,8.4,1,2,21,0,0,0,1,0,0,ATM,Travel,Branch/ATM,Credit,India,ATM Machine,1,0.9578,1
+13.82,35.07,0.394,0.0097,38,50,1430.22,735.08,7,2,18,0,0,1,0,1,0,Wire Transfer,Dining,Card Not Present,Prepaid,Brazil,Desktop Web,0,0.956,1
+350.48,91.17,3.844,0.0313,57,12,11192.42,1602.11,4,0,20,0,0,1,1,0,1,Online,Electronics,Web,Credit,UAE,Desktop Web,1,0.9547,1
+923.25,156.2,5.911,0.4163,22,23,2217.88,2617.16,4,1,12,0,0,1,0,0,1,Online,Luxury Goods,Web,Credit,UK,Mobile iOS,0,0.9537,1
+191.89,192.12,0.999,0.0465,40,6,4122.99,1.59,9,0,9,0,0,0,1,0,1,Online,Gaming,Web,Debit,India,Mobile Android,1,0.9534,1
+304.24,70.85,4.294,0.0572,55,9,5321.82,14.09,9,2,16,0,0,0,0,0,0,POS,Travel,Card Present,Prepaid,USA,POS Terminal,1,0.9517,1
+89.68,63.16,1.42,0.0075,31,8,11904.66,6.35,4,4,1,0,1,0,0,0,1,POS,Electronics,Card Present,Debit,UAE,POS Terminal,1,0.9496,1
+2144.24,334.26,6.415,0.1405,73,31,15263.92,0.7,4,0,2,1,1,0,0,0,1,Online,Luxury Goods,Web,Debit,USA,Mobile iOS,0,0.9483,1
+15.24,15.87,0.96,0.0135,58,14,1129.8,3097.02,6,0,12,0,0,1,1,1,0,Online,Healthcare,Web,Debit,Nigeria,Mobile iOS,1,0.9457,1
+33.58,39.09,0.859,0.0027,56,23,12558.01,927.55,7,0,9,1,0,1,0,1,1,ATM,Electronics,Branch/ATM,Credit,Russia,ATM Machine,1,0.9455,1
+419.87,69.06,6.08,1.9309,30,17,217.45,2.72,5,0,2,0,1,0,0,0,1,Online,Luxury Goods,Web,Prepaid,India,Mobile iOS,1,0.9451,1
+228.58,74.4,3.072,0.1336,40,32,1710.71,1.56,4,2,10,0,0,0,1,0,1,Mobile App,Electronics,Mobile,Debit,Singapore,POS Terminal,0,0.9449,1
+52.85,32.69,1.617,0.0049,37,18,10843.08,6.09,7,3,12,0,0,0,0,0,1,Mobile App,Luxury Goods,Mobile,Debit,USA,Mobile Android,1,0.9444,1
+125.4,38.8,3.232,0.0033,60,70,37879.04,10.87,8,0,6,0,0,0,1,0,1,Mobile App,Crypto/Exchange,Mobile,Credit,India,POS Terminal,1,0.9436,1
+54.92,64.21,0.855,0.0052,36,8,10614.79,1677.03,11,0,15,0,0,1,0,0,0,UPI/Instant,Utilities,Mobile,Credit,UAE,Desktop Web,1,0.9435,1
+272.99,91.64,2.979,0.0473,32,20,5769.98,2.57,6,2,9,0,0,0,1,0,0,Mobile App,Groceries,Mobile,Debit,Singapore,Mobile iOS,1,0.9422,1
+910.37,82.32,11.059,0.055,18,59,16538.78,4.31,2,0,20,1,0,0,1,0,1,Mobile App,Luxury Goods,Mobile,Prepaid,India,Mobile Android,0,0.9416,1
+8.67,18.63,0.465,0.0033,40,78,2659.27,2211.69,3,4,7,0,0,1,0,0,1,Online,Gaming,Web,Debit,UK,Mobile iOS,0,0.9412,1
+149.65,26.84,5.576,0.0467,78,63,3204.65,10.39,7,0,11,1,0,0,0,0,1,Online,Crypto/Exchange,Web,Credit,India,Mobile iOS,1,0.9397,1
+901.93,125.52,7.186,0.3937,46,31,2291.15,3.38,7,0,21,1,0,0,0,0,1,UPI/Instant,Luxury Goods,Mobile,Prepaid,USA,Desktop Web,0,0.939,1
+305.71,56.16,5.444,0.011,39,31,27802.23,12.02,7,0,10,1,0,0,0,0,1,Wire Transfer,Crypto/Exchange,Card Not Present,Debit,USA,Mobile iOS,0,0.9376,1
+388.65,74.59,5.21,1.7873,30,17,217.45,8.36,7,0,1,1,1,0,0,0,1,POS,Crypto/Exchange,Card Present,Prepaid,India,POS Terminal,0,0.9366,1
+562.0,118.46,4.744,0.0608,60,128,9239.73,3699.74,6,0,8,0,0,1,0,1,1,POS,Crypto/Exchange,Card Present,Debit,Russia,POS Terminal,1,0.936,1
+226.96,92.66,2.449,0.0163,41,36,13936.48,3.99,8,0,19,1,0,0,0,0,1,Wire Transfer,Electronics,Card Not Present,Credit,Germany,Mobile iOS,0,0.9343,1
+615.7,67.02,9.187,0.055,42,35,11193.06,29.49,4,1,14,0,0,0,0,0,1,POS,Luxury Goods,Card Present,Debit,Singapore,POS Terminal,1,0.9329,1
+78.83,26.34,2.993,0.0131,25,27,6039.61,0.6,5,4,23,0,0,0,0,0,0,POS,Utilities,Card Present,Debit,Singapore,POS Terminal,0,0.9321,1
+1512.16,145.67,10.381,0.2916,40,7,5185.15,2935.93,3,0,9,0,0,1,0,1,0,Mobile App,Travel,Mobile,Credit,Russia,Desktop Web,1,0.9315,1
+84.36,18.67,4.518,0.008,48,1,10575.15,12.11,6,1,12,0,0,0,0,0,1,Wire Transfer,Electronics,Card Not Present,Credit,India,Desktop Web,0,0.9304,1
+347.17,165.85,2.093,0.0291,31,17,11932.29,1.92,8,0,20,1,0,0,1,0,1,ATM,Electronics,Branch/ATM,Credit,India,ATM Machine,0,0.9304,1
+308.77,73.19,4.219,0.0116,54,28,26537.2,4.01,5,2,7,0,0,0,0,0,1,Mobile App,Electronics,Mobile,Prepaid,India,POS Terminal,1,0.9303,1
+96.34,29.65,3.249,0.0082,27,1,11756.57,16.44,4,3,9,0,0,0,0,0,1,Online,Electronics,Web,Debit,UAE,Mobile Android,1,0.9291,1
+358.2,65.0,5.511,0.1122,18,21,3191.42,9.37,5,1,8,0,0,0,0,0,1,Wire Transfer,Luxury Goods,Card Not Present,Credit,Singapore,Mobile iOS,0,0.9275,1
+36.69,60.14,0.61,0.0158,29,4,2326.88,7.16,7,4,19,0,0,0,0,0,0,POS,Groceries,Card Present,Debit,India,POS Terminal,1,0.9269,1
+140.45,115.14,1.22,0.0101,48,52,13922.82,1369.35,7,0,12,0,0,1,1,1,0,Online,Fuel,Web,Debit,Brazil,Mobile Android,1,0.9268,1
+429.28,101.72,4.22,0.079,47,18,5431.33,2419.43,5,0,18,1,0,1,1,0,1,UPI/Instant,Crypto/Exchange,Mobile,Credit,UAE,ATM Machine,1,0.9256,1
+147.17,17.01,8.652,0.0207,45,56,7097.73,2.09,6,0,12,0,0,0,0,0,1,POS,Luxury Goods,Card Present,Credit,UAE,POS Terminal,0,0.9254,1
+702.61,97.79,7.185,0.1552,51,5,4527.03,5.11,6,2,10,0,0,0,0,0,0,POS,Travel,Card Present,Debit,Germany,POS Terminal,0,0.9248,1
+927.09,222.68,4.163,0.239,47,37,3878.74,2.88,8,1,12,1,0,0,0,0,1,Mobile App,Luxury Goods,Mobile,Debit,India,Desktop Web,1,0.9238,1
+438.77,103.96,4.221,0.2116,41,109,2073.92,23.46,6,1,8,0,0,0,0,0,1,Wire Transfer,Crypto/Exchange,Card Not Present,Credit,Singapore,POS Terminal,0,0.923,1
+66.49,67.06,0.992,0.0284,47,34,2337.69,70.7,5,4,1,0,1,0,0,0,0,POS,Dining,Card Present,Debit,Germany,POS Terminal,0,0.9222,1
+132.57,40.87,3.244,0.018,56,33,7382.6,10.6,3,3,6,1,0,0,1,0,1,ATM,Crypto/Exchange,Branch/ATM,Debit,Germany,ATM Machine,0,0.9205,1
+319.27,184.15,1.734,0.0193,45,15,16503.93,61.45,5,4,13,0,0,0,0,0,0,Wire Transfer,Utilities,Card Not Present,Credit,India,Desktop Web,0,0.9199,1
+1790.89,193.69,9.246,1.3423,45,99,1334.17,9.69,2,2,8,0,0,0,0,0,0,Online,Healthcare,Web,Prepaid,UK,Mobile Android,1,0.9174,1
+306.81,110.91,2.766,0.0059,33,2,51587.53,10.82,10,0,8,0,0,0,0,0,1,Mobile App,Electronics,Mobile,Credit,UK,Mobile iOS,1,0.9147,1
+31.63,50.13,0.631,0.0015,71,2,21403.85,6.67,6,0,1,0,1,0,1,0,1,Wire Transfer,Gaming,Card Not Present,Debit,Germany,Desktop Web,0,0.9128,1
+277.72,154.66,1.796,0.0762,54,3,3644.93,98.97,6,1,0,0,1,0,0,0,1,Online,Electronics,Web,Credit,USA,Desktop Web,0,0.9121,1
+64.65,22.43,2.882,0.0107,25,27,6039.61,5756.84,2,1,19,0,0,1,1,1,1,UPI/Instant,Gaming,Mobile,Debit,Russia,Mobile iOS,1,0.912,1
+118.7,125.45,0.946,0.0797,41,3,1489.51,1002.53,7,1,15,1,0,1,0,1,0,ATM,Fuel,Branch/ATM,Prepaid,Russia,ATM Machine,0,0.9098,1
+228.51,60.54,3.775,0.0378,73,16,6039.55,10.46,3,3,15,0,0,0,0,0,1,Mobile App,Electronics,Mobile,Debit,Germany,Mobile iOS,0,0.9097,1
+449.95,66.75,6.741,0.0703,57,45,6400.24,1.88,5,1,17,0,0,0,0,0,1,Online,Crypto/Exchange,Web,Credit,UK,Mobile Android,0,0.908,1
+427.85,134.34,3.185,0.0267,29,62,16045.76,7.29,7,0,7,0,0,0,1,0,1,Mobile App,Electronics,Mobile,Credit,India,Mobile Android,1,0.9077,1
+1126.19,258.02,4.365,0.0642,39,21,17543.95,17.24,5,0,10,0,0,0,1,0,1,Online,Electronics,Web,Debit,USA,Desktop Web,0,0.9051,1
+314.88,86.27,3.65,0.2279,38,7,1381.6,42.68,4,2,9,0,0,0,0,0,1,Wire Transfer,Luxury Goods,Card Not Present,Credit,UAE,POS Terminal,0,0.9037,1
+322.69,204.13,1.581,0.43,18,15,750.39,471.16,5,0,8,1,0,1,1,0,1,POS,Electronics,Card Present,Credit,India,POS Terminal,0,0.9036,1
+138.06,90.19,1.531,0.0292,62,18,4735.68,2.38,10,0,12,0,0,0,1,0,0,Mobile App,Fuel,Mobile,Debit,USA,Mobile Android,1,0.9032,1
+365.38,37.32,9.79,0.0282,44,17,12979.67,15.34,2,1,23,0,0,0,0,0,1,POS,Electronics,Card Present,Credit,India,POS Terminal,0,0.9024,1
+453.41,208.09,2.179,0.1091,47,1,4157.74,3.3,5,4,11,0,0,0,0,0,0,POS,Groceries,Card Present,Debit,USA,POS Terminal,1,0.902,1
+145.79,199.66,0.73,0.0475,29,74,3066.62,14.6,6,2,14,0,0,0,1,0,0,Online,Utilities,Web,Credit,USA,Mobile Android,1,0.9016,1
+38.23,43.82,0.872,0.017,48,15,2243.45,9.88,4,4,8,0,0,0,0,0,0,Wire Transfer,Groceries,Card Not Present,Credit,India,POS Terminal,0,0.9005,1
+60.47,62.94,0.961,0.0527,34,66,1146.37,2751.93,5,2,11,0,0,1,0,1,0,Online,Dining,Web,Debit,Nigeria,Mobile iOS,1,0.8998,1
+1074.32,91.84,11.698,0.0352,44,29,30504.21,4.52,2,0,14,0,0,0,0,0,1,POS,Electronics,Card Present,Credit,India,POS Terminal,1,0.8998,1
+261.74,30.93,8.462,0.0433,56,33,6039.55,5.63,4,0,21,0,0,0,0,0,1,Online,Luxury Goods,Web,Credit,India,Mobile Android,1,0.8995,1
+430.4,74.14,5.805,0.0684,40,8,6289.39,3167.31,7,0,12,0,0,1,0,0,0,Mobile App,Travel,Mobile,Credit,India,Mobile iOS,1,0.898,1
+48.52,119.45,0.406,0.0461,67,79,1052.32,9.79,6,3,6,0,0,0,0,0,0,Online,Utilities,Web,Prepaid,Germany,POS Terminal,1,0.8977,1
+116.01,153.74,0.755,0.0308,51,19,3768.18,12.65,3,4,15,0,0,0,1,0,0,Online,Groceries,Web,Debit,UAE,Mobile Android,1,0.8969,1
+281.23,86.4,3.255,0.1762,40,55,1596.52,0.66,5,0,22,0,0,0,1,0,1,Online,Electronics,Web,Debit,India,Mobile iOS,1,0.8948,1
+295.62,33.45,8.838,0.0209,43,20,14116.37,2.9,4,0,19,0,0,0,0,0,1,Online,Luxury Goods,Web,Debit,UK,POS Terminal,0,0.8938,1
+67.3,45.16,1.49,0.0107,44,16,6318.83,2082.77,8,0,19,0,0,1,0,1,0,POS,Groceries,Card Present,Credit,Nigeria,POS Terminal,1,0.8925,1
+61.58,46.51,1.324,0.0148,43,38,4161.22,1098.86,10,0,17,0,0,1,0,0,0,POS,Dining,Card Present,Debit,UK,POS Terminal,1,0.8914,1
+27.04,49.41,0.547,0.003,42,23,8940.42,992.33,5,1,16,0,0,1,0,1,0,Wire Transfer,Groceries,Card Not Present,Debit,Russia,Mobile Android,0,0.8911,1
+91.36,44.13,2.07,0.2072,51,55,440.91,42.03,6,2,18,1,0,0,0,0,0,Online,Utilities,Web,Debit,UAE,POS Terminal,0,0.8906,1
+1062.82,135.09,7.867,0.1691,42,7,6285.75,3.09,4,0,11,1,0,0,0,0,1,Online,Electronics,Web,Credit,UAE,ATM Machine,0,0.8892,1
+89.18,39.8,2.241,0.2023,51,55,440.91,32.72,9,0,7,0,0,0,0,0,1,Online,Electronics,Web,Debit,UAE,Desktop Web,0,0.8877,1
+175.19,80.28,2.182,0.094,39,9,1864.11,3834.5,4,0,15,0,0,1,1,1,1,POS,Electronics,Card Present,Credit,Nigeria,POS Terminal,0,0.8867,1
+509.14,152.24,3.344,0.0985,47,23,5171.51,3.16,4,3,16,0,0,0,0,0,1,POS,Luxury Goods,Card Present,Credit,USA,POS Terminal,0,0.8858,1
+36.44,114.7,0.318,0.0051,30,15,7090.29,2.61,6,4,8,0,0,0,0,0,0,UPI/Instant,Dining,Mobile,Credit,USA,Mobile iOS,0,0.8848,1
+323.14,259.54,1.245,0.0176,58,2,18347.13,650.77,8,0,8,1,0,1,0,1,0,POS,Groceries,Card Present,Credit,Brazil,POS Terminal,1,0.8819,1
+1129.47,144.86,7.797,0.0539,53,20,20939.92,43.05,6,0,11,0,0,0,0,0,1,UPI/Instant,Luxury Goods,Mobile,Debit,India,ATM Machine,0,0.8786,1
+265.42,113.83,2.332,0.1246,54,5,2129.41,3.77,7,1,16,1,0,0,0,0,1,POS,Electronics,Card Present,Debit,USA,POS Terminal,0,0.8786,1
+79.43,46.55,1.706,0.0272,60,3,2920.81,1018.22,8,0,14,0,0,1,0,0,0,POS,Groceries,Card Present,Credit,India,POS Terminal,0,0.8778,1
+238.68,82.88,2.88,0.0444,46,48,5378.53,1746.84,5,0,8,0,0,1,0,1,1,UPI/Instant,Gaming,Mobile,Credit,Brazil,Mobile iOS,0,0.8773,1
+267.65,46.0,5.818,0.052,18,2,5145.7,9.79,2,0,14,1,0,0,1,0,1,Online,Electronics,Web,Debit,USA,POS Terminal,0,0.8757,1
+329.26,141.57,2.326,0.0361,52,55,9111.52,1.65,7,0,13,0,0,0,0,0,1,Online,Gaming,Web,Credit,USA,POS Terminal,0,0.8748,1
+516.94,239.61,2.157,0.0998,34,70,5181.18,12.43,4,4,11,1,0,0,0,0,0,Online,Utilities,Web,Debit,Germany,Desktop Web,0,0.8728,1
+135.39,100.1,1.353,0.0132,46,79,10286.51,8.35,7,0,6,1,0,0,1,0,1,UPI/Instant,Gaming,Mobile,Credit,UAE,POS Terminal,0,0.872,1
+41.57,26.32,1.579,0.0075,71,61,5568.15,2349.42,2,3,20,1,0,1,1,0,0,Online,Dining,Web,Debit,UK,Desktop Web,1,0.8719,1
+26.99,13.6,1.985,0.0156,39,54,1724.93,4.74,5,2,16,1,0,0,1,0,0,POS,Healthcare,Card Present,Debit,Singapore,POS Terminal,0,0.8701,1
+33.24,23.39,1.421,0.0064,27,2,5224.63,1.34,4,1,0,1,1,0,1,0,1,POS,Gaming,Card Present,Credit,India,POS Terminal,1,0.8699,1
+107.39,28.54,3.763,0.0243,51,35,4418.45,19.99,3,3,13,1,0,0,0,0,0,Online,Groceries,Web,Debit,USA,Mobile iOS,1,0.8694,1
+178.34,40.47,4.407,0.0242,56,33,7382.6,6.97,5,1,23,0,0,0,0,0,1,UPI/Instant,Electronics,Mobile,Debit,Germany,Mobile iOS,0,0.8691,1
+796.48,69.02,11.54,0.0435,72,2,18289.73,11.43,3,0,12,0,0,0,0,0,0,Online,Travel,Web,Credit,India,Mobile iOS,0,0.8683,1
+607.06,54.55,11.129,0.3804,41,38,1595.91,1027.4,2,0,15,0,0,1,0,0,0,POS,Travel,Card Present,Credit,Germany,POS Terminal,0,0.8677,1
+326.17,304.58,1.071,0.1145,49,21,2848.23,1002.5,5,2,19,0,0,1,0,1,0,Online,Travel,Web,Debit,Brazil,POS Terminal,1,0.8668,1
+162.75,125.56,1.296,0.0066,58,21,24732.84,1267.47,6,0,20,0,0,1,0,0,1,Mobile App,Gaming,Mobile,Credit,USA,Mobile iOS,0,0.8661,1
+55.09,54.32,1.014,0.0085,49,8,6513.18,3.43,3,4,1,1,1,0,0,0,0,Mobile App,Dining,Mobile,Debit,India,POS Terminal,1,0.8637,1
+4.12,12.92,0.319,0.0002,39,19,21195.35,9.79,7,3,14,1,0,0,0,0,0,POS,Utilities,Card Present,Credit,India,POS Terminal,0,0.863,1
+169.07,20.75,8.148,0.0285,52,35,5937.13,7.47,5,0,9,0,0,0,0,0,1,POS,Luxury Goods,Card Present,Credit,India,POS Terminal,0,0.863,1
+1452.37,439.24,3.307,0.1918,31,17,7572.07,13.43,5,0,10,0,0,0,1,0,1,Mobile App,Electronics,Mobile,Debit,USA,POS Terminal,0,0.8627,1
+18.02,32.57,0.553,0.0008,37,2,23460.56,1645.26,7,0,13,1,0,1,0,1,0,Online,Fuel,Web,Prepaid,Russia,Mobile Android,0,0.8616,1
+314.58,66.74,4.714,0.0758,35,70,4152.46,2140.52,4,0,5,0,0,1,1,1,0,Online,Travel,Web,Debit,Brazil,Mobile Android,0,0.8583,1
+81.96,60.21,1.361,0.0057,30,27,14256.33,10.95,5,3,0,1,1,0,0,0,0,POS,Dining,Card Present,Debit,Germany,POS Terminal,0,0.858,1
+206.42,92.96,2.221,0.3027,39,3,681.98,0.81,6,0,3,0,1,0,0,0,1,Online,Luxury Goods,Web,Debit,India,POS Terminal,0,0.856,1
+43.57,26.34,1.654,0.0078,71,61,5568.15,1138.15,4,1,7,0,0,1,0,1,0,Online,Utilities,Web,Debit,Brazil,POS Terminal,0,0.8558,1
+408.38,89.78,4.549,0.1748,35,31,2336.58,1370.05,4,0,8,0,0,1,0,0,1,Online,Crypto/Exchange,Web,Credit,India,Mobile Android,0,0.8554,1
+282.92,37.65,7.514,0.0932,49,29,3035.26,9.15,4,0,16,0,0,0,0,0,1,Online,Electronics,Web,Debit,Germany,ATM Machine,0,0.8537,1
+112.91,97.88,1.154,0.0156,18,6,7227.31,1132.51,6,0,13,0,0,1,1,0,0,UPI/Instant,Utilities,Mobile,Debit,Germany,Mobile Android,0,0.8524,1
+37.05,25.77,1.438,0.0068,45,10,5423.01,3.66,7,2,9,0,0,0,0,0,0,Online,Fuel,Web,Debit,India,POS Terminal,1,0.8504,1
+114.66,147.96,0.775,0.0166,34,50,6897.47,1605.48,6,0,6,0,0,1,0,1,0,Online,Healthcare,Web,Credit,Russia,Mobile Android,1,0.8499,1
+52.77,11.07,4.767,0.0103,41,6,5123.69,4.65,5,1,18,0,0,0,0,0,1,POS,Electronics,Card Present,Credit,India,POS Terminal,0,0.8491,1
+75.45,80.61,0.936,0.0847,45,41,891.3,33.77,9,0,0,1,1,0,0,0,0,Online,Utilities,Web,Debit,India,Desktop Web,1,0.8487,1
+352.98,44.25,7.977,0.0307,22,2,11491.26,4.67,5,0,8,0,0,0,0,0,1,ATM,Luxury Goods,Branch/ATM,Credit,India,ATM Machine,0,0.8482,1
+140.19,45.0,3.115,0.0103,26,2,13613.94,6.16,8,0,16,1,0,0,0,0,1,Online,Luxury Goods,Web,Debit,India,Desktop Web,0,0.8466,1
+99.82,46.53,2.145,0.0171,27,148,5830.9,613.73,5,1,13,0,0,1,0,1,1,POS,Luxury Goods,Card Present,Debit,Brazil,POS Terminal,0,0.8455,1
+30.99,31.47,0.985,0.0011,46,6,27115.92,10.71,6,1,2,1,1,0,0,0,0,Online,Groceries,Web,Credit,USA,Mobile iOS,0,0.8443,1
+58.14,107.26,0.542,0.0036,35,11,15978.99,1500.66,4,0,2,0,1,1,1,0,0,Online,Fuel,Web,Debit,Germany,POS Terminal,0,0.8442,1
+369.0,141.21,2.613,0.0455,18,12,8106.35,3.77,5,1,20,0,0,0,0,0,1,Online,Gaming,Web,Credit,India,POS Terminal,1,0.8439,1
+116.45,47.31,2.461,0.0137,53,13,8511.31,1998.54,5,0,9,0,0,1,1,0,0,Wire Transfer,Fuel,Card Not Present,Credit,UK,Mobile iOS,1,0.8438,1
+609.91,221.66,2.752,0.8128,18,15,750.39,976.31,5,0,7,0,0,1,0,0,1,Mobile App,Electronics,Mobile,Credit,India,Mobile iOS,1,0.8437,1
+586.7,122.09,4.805,0.0349,35,8,16806.77,10.53,3,0,15,0,0,0,1,0,1,Online,Electronics,Web,Debit,USA,Mobile Android,1,0.8411,1
+593.36,52.47,11.309,0.1051,64,20,5644.68,15.91,3,1,14,0,0,0,0,0,0,ATM,Travel,Branch/ATM,Prepaid,India,ATM Machine,0,0.8406,1
+219.44,65.21,3.365,0.0111,31,45,19847.26,9.79,2,0,0,0,1,1,1,0,0,Online,Travel,Web,Credit,USA,POS Terminal,0,0.8402,1
+760.21,190.65,3.987,0.1529,26,29,4970.32,0.48,6,0,8,1,0,0,0,0,1,Online,Electronics,Web,Credit,India,Mobile Android,1,0.8396,1
+87.76,75.67,1.16,0.0161,28,3,5463.64,41.29,8,0,0,0,1,0,0,0,0,Online,Healthcare,Web,Credit,UK,POS Terminal,0,0.8387,1
+334.5,92.11,3.632,0.1061,23,37,3153.59,4959.82,2,2,14,0,0,1,0,0,1,UPI/Instant,Electronics,Mobile,Credit,Germany,Mobile iOS,0,0.8386,1
+29.49,117.78,0.25,0.0087,56,6,3385.29,9.79,8,0,16,0,0,0,1,0,0,ATM,Groceries,Branch/ATM,Debit,Singapore,POS Terminal,0,0.8385,1
+36.56,45.4,0.805,0.0071,18,2,5145.7,6.13,6,2,7,0,0,0,0,0,1,Online,Gaming,Web,Debit,USA,Desktop Web,1,0.8357,1
+122.98,93.62,1.314,0.0593,45,35,2075.58,3425.83,5,2,9,0,0,1,0,1,0,Online,Travel,Web,Credit,Brazil,Mobile iOS,1,0.8338,1
+207.85,38.66,5.376,0.0055,60,70,37879.04,37.78,5,0,16,0,0,0,0,0,1,Wire Transfer,Crypto/Exchange,Card Not Present,Credit,India,POS Terminal,0,0.8334,1
+162.84,50.49,3.225,0.013,54,22,12564.53,16.38,5,0,17,0,0,0,1,0,1,Wire Transfer,Luxury Goods,Card Not Present,Debit,USA,Desktop Web,0,0.8332,1
+187.75,41.09,4.569,0.1153,42,1,1627.67,6.05,4,0,10,0,0,0,1,0,1,Online,Electronics,Web,Debit,India,ATM Machine,0,0.8308,1
+264.48,43.32,6.105,0.2811,63,62,940.73,29.97,7,0,17,1,0,0,0,0,0,Online,Travel,Web,Credit,Singapore,Mobile Android,0,0.8305,1
+120.79,197.99,0.61,0.0261,40,46,4627.32,1979.08,4,0,13,0,0,1,1,1,0,UPI/Instant,Healthcare,Mobile,Credit,Russia,POS Terminal,0,0.8271,1
+58.11,45.76,1.27,0.0081,35,19,7190.83,970.61,4,0,6,1,0,1,0,1,1,Online,Electronics,Web,Credit,Brazil,Mobile iOS,0,0.826,1
+276.3,96.85,2.853,0.0897,55,62,3081.57,2671.21,4,1,18,0,0,1,0,1,0,Mobile App,Healthcare,Mobile,Credit,Russia,ATM Machine,1,0.8247,1
+275.03,44.3,6.208,0.1428,36,15,1925.91,127.56,2,1,20,1,0,0,1,0,1,POS,Crypto/Exchange,Card Present,Credit,India,POS Terminal,0,0.8234,1
+40.35,12.54,3.218,0.0116,56,1,3470.27,46.88,7,0,14,0,0,0,0,0,1,ATM,Electronics,Branch/ATM,Credit,USA,ATM Machine,0,0.8217,1
+52.94,81.68,0.648,0.0121,44,33,4366.56,52.67,3,4,2,1,1,0,0,0,0,POS,Utilities,Card Present,Debit,USA,POS Terminal,0,0.8205,1
+100.81,23.72,4.25,0.0319,38,3,3163.43,1805.21,6,0,19,0,0,1,0,1,0,Mobile App,Travel,Mobile,Debit,Russia,Desktop Web,1,0.8204,1
+544.36,209.33,2.6,0.2105,36,34,2585.96,2.18,8,0,10,0,0,0,0,0,0,Online,Utilities,Web,Debit,UAE,POS Terminal,0,0.8178,1
+524.7,324.19,1.618,0.0493,38,157,10644.44,3.75,6,3,9,0,0,0,0,0,0,Wire Transfer,Groceries,Card Not Present,Credit,UAE,Desktop Web,0,0.8148,1
+236.18,84.97,2.78,0.3642,48,53,648.46,1413.85,5,0,15,0,0,1,0,0,1,POS,Gaming,Card Present,Credit,India,POS Terminal,1,0.814,1
+1390.42,166.55,8.348,0.0248,54,25,56016.99,3.83,2,1,7,0,0,0,0,0,1,ATM,Electronics,Branch/ATM,Debit,UAE,ATM Machine,0,0.8122,1
+899.66,293.62,3.064,0.0289,44,68,31104.21,2068.59,3,0,8,0,0,1,1,0,0,Online,Healthcare,Web,Credit,Germany,Mobile Android,0,0.8122,1
+923.49,109.47,8.436,0.0804,50,31,11479.13,2.28,6,0,13,0,0,0,0,0,0,POS,Travel,Card Present,Credit,USA,POS Terminal,0,0.8103,1
+186.9,50.15,3.727,0.0105,60,2,17885.12,7.31,3,3,16,0,0,0,0,0,1,ATM,Crypto/Exchange,Branch/ATM,Credit,India,ATM Machine,0,0.8081,1
+342.97,57.15,6.001,0.0764,41,82,4488.16,23.55,3,0,6,0,0,0,1,0,1,POS,Electronics,Card Present,Credit,Germany,POS Terminal,1,0.807,1
+62.18,107.9,0.576,0.0056,45,33,11025.89,3.95,6,4,17,0,0,0,0,0,0,POS,Fuel,Card Present,Debit,India,POS Terminal,1,0.8061,1
+713.15,171.74,4.152,0.2421,52,66,2946.13,10.01,6,0,8,0,0,0,1,0,0,Online,Travel,Web,Debit,India,POS Terminal,0,0.8047,1
+367.71,71.05,5.175,0.0858,44,58,4287.2,6.58,2,2,21,0,0,0,1,0,0,ATM,Groceries,Branch/ATM,Debit,USA,ATM Machine,1,0.8037,1
+117.77,37.09,3.175,0.0149,50,30,7881.81,15.96,4,3,16,1,0,0,0,0,0,POS,Groceries,Card Present,Debit,USA,POS Terminal,0,0.8012,1
+515.75,95.73,5.388,0.0242,56,23,21329.38,4.26,4,0,13,0,0,0,1,0,1,ATM,Crypto/Exchange,Branch/ATM,Debit,USA,ATM Machine,0,0.7991,1
+274.76,265.37,1.035,0.039,39,6,7042.25,1676.8,5,1,9,0,0,1,0,0,1,POS,Gaming,Card Present,Debit,Germany,POS Terminal,0,0.7982,1
+36.65,74.51,0.492,0.0166,51,18,2202.11,5.32,8,2,16,0,0,0,0,0,0,POS,Groceries,Card Present,Debit,India,POS Terminal,1,0.7978,1
+62.46,52.11,1.199,0.027,46,15,2311.41,11.96,3,2,8,1,0,0,1,0,0,Wire Transfer,Utilities,Card Not Present,Credit,India,Mobile iOS,0,0.7953,1
+6.14,26.82,0.229,0.0018,61,18,3457.18,1227.08,3,0,3,0,1,1,1,1,0,Online,Dining,Web,Credit,Nigeria,Desktop Web,0,0.7951,1
+46.55,38.53,1.208,0.0229,46,38,2029.97,974.84,5,1,8,1,0,1,0,1,0,POS,Healthcare,Card Present,Debit,Brazil,POS Terminal,0,0.7913,1
+115.87,116.49,0.995,0.0369,39,36,3139.45,2059.88,4,1,16,0,0,1,0,1,1,UPI/Instant,Gaming,Mobile,Debit,Brazil,Mobile iOS,0,0.7898,1
+461.42,147.15,3.136,0.0484,44,128,9538.72,10.25,5,0,8,1,0,0,1,0,1,Online,Crypto/Exchange,Web,Debit,USA,Mobile Android,1,0.7897,1
+566.02,159.4,3.551,0.4147,61,13,1364.87,33.71,5,0,0,1,1,0,0,0,1,POS,Electronics,Card Present,Debit,India,POS Terminal,0,0.7886,1
+282.67,49.48,5.713,0.0467,18,5,6054.23,805.29,2,0,16,1,0,1,0,0,1,Mobile App,Electronics,Mobile,Credit,India,Mobile Android,0,0.785,1
+1044.87,311.51,3.354,0.0433,46,1,24131.13,1129.91,5,0,9,1,0,1,0,0,1,Online,Luxury Goods,Web,Debit,UK,Desktop Web,0,0.7809,1
+138.83,146.81,0.946,0.0443,35,77,3136.55,10.13,7,0,4,0,1,0,1,0,0,POS,Groceries,Card Present,Credit,UAE,POS Terminal,0,0.7808,1
+121.93,74.7,1.632,0.0046,34,46,26717.43,2.4,3,2,13,0,0,0,1,0,0,Online,Healthcare,Web,Credit,India,Mobile iOS,0,0.7804,1
+134.25,43.59,3.08,0.0606,50,43,2215.11,2.62,4,1,1,0,1,0,0,0,1,POS,Electronics,Card Present,Debit,Singapore,POS Terminal,0,0.7797,1
+117.51,54.27,2.165,0.0053,52,36,22184.97,3.4,7,0,1,0,1,0,0,0,0,Mobile App,Utilities,Mobile,Prepaid,India,POS Terminal,1,0.7772,1
+38.53,29.27,1.316,0.0063,38,65,6147.91,2642.43,3,0,5,0,0,1,1,1,1,Mobile App,Electronics,Mobile,Debit,Nigeria,Mobile iOS,1,0.7772,1
+518.19,143.64,3.608,0.022,48,4,23537.55,2070.92,3,0,12,0,0,1,0,1,1,Mobile App,Electronics,Mobile,Debit,Russia,Desktop Web,1,0.7765,1
+719.76,211.47,3.404,0.0111,20,27,64740.09,11.26,8,0,5,0,0,0,0,0,1,Mobile App,Luxury Goods,Mobile,Credit,India,Mobile Android,1,0.7758,1
+14.84,28.03,0.529,0.0025,52,40,5983.14,1292.09,5,1,21,0,0,1,0,0,1,Mobile App,Gaming,Mobile,Credit,India,Desktop Web,0,0.7749,1
+65.21,122.31,0.533,0.0024,20,33,26822.38,10.62,7,3,6,1,0,0,0,0,0,Online,Fuel,Web,Credit,UK,Mobile Android,0,0.7744,1
+56.34,98.09,0.574,0.0055,74,20,10258.67,9.79,4,4,17,0,0,0,0,0,0,POS,Groceries,Card Present,Credit,USA,POS Terminal,0,0.7717,1
+112.1,28.78,3.895,0.0868,34,27,1291.35,1.68,3,0,17,1,0,0,1,0,1,Online,Crypto/Exchange,Web,Credit,India,POS Terminal,1,0.77,1
+55.36,49.18,1.126,0.0092,63,62,6039.55,5.01,8,0,21,0,0,0,0,0,0,Online,Healthcare,Web,Credit,Singapore,Mobile iOS,0,0.7697,1
+49.98,63.88,0.782,0.0106,40,19,4714.54,864.52,3,0,13,1,0,1,1,1,0,Online,Utilities,Web,Credit,Nigeria,Mobile Android,1,0.7684,1
+326.14,49.39,6.603,0.0172,18,25,18966.2,9.79,4,2,20,0,0,0,0,0,0,ATM,Groceries,Branch/ATM,Debit,UK,ATM Machine,0,0.7677,1
+132.6,73.09,1.814,0.0101,50,16,13188.39,700.66,6,0,13,0,0,1,0,0,0,Online,Fuel,Web,Credit,UAE,Mobile iOS,1,0.7672,1
+8.39,52.38,0.16,0.0005,49,36,16011.9,896.66,6,0,21,1,0,1,0,1,0,Online,Dining,Web,Debit,Brazil,Mobile iOS,0,0.7667,1
+177.25,41.47,4.274,0.0873,45,49,2029.49,16.2,6,0,19,0,0,0,0,0,1,Mobile App,Crypto/Exchange,Mobile,Debit,USA,POS Terminal,0,0.7663,1

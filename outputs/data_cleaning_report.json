@@ -1,0 +1,62 @@
+{
+  "raw_rows": 12180,
+  "raw_cols": 20,
+  "raw_missing_total": 1446,
+  "raw_missing_by_col": {
+    "amount": 16,
+    "merchant_category": 215,
+    "customer_age": 341,
+    "account_balance": 180,
+    "country": 123,
+    "device_type": 270,
+    "distance_from_home_km": 301
+  },
+  "raw_duplicates": 180,
+  "duplicates_removed": 180,
+  "invalid_timestamps_removed": 0,
+  "currency_strings_cleaned": 80,
+  "negative_amounts_corrected": 35,
+  "missing_amounts_imputed": 15,
+  "extreme_outliers_capped": 18,
+  "amount_upper_cap": 4244.45,
+  "invalid_ages_corrected": 25,
+  "imputation_details": {
+    "customer_age": {
+      "count": 361,
+      "strategy": "median",
+      "fill_value": 41.0
+    },
+    "distance_from_home_km": {
+      "count": 300,
+      "strategy": "median",
+      "fill_value": 9.79
+    },
+    "account_balance": {
+      "count": 180,
+      "strategy": "median",
+      "fill_value": 6039.55
+    },
+    "merchant_category": {
+      "count": 215,
+      "strategy": "mode",
+      "fill_value": "Groceries"
+    },
+    "device_type": {
+      "count": 264,
+      "strategy": "mode",
+      "fill_value": "POS Terminal"
+    },
+    "country": {
+      "count": 120,
+      "strategy": "mode",
+      "fill_value": "India"
+    }
+  },
+  "clean_rows": 12000,
+  "clean_cols": 31,
+  "clean_missing_total": 0,
+  "clean_duplicates": 0,
+  "fraud_count": 821,
+  "legit_count": 11179,
+  "fraud_rate_pct": 6.84
+}

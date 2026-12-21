@@ -1,0 +1,194 @@
+{
+  "total_transactions": 12000,
+  "total_volume_usd": 2021524.95,
+  "fraud_volume_usd": 338512.41,
+  "fraud_volume_share_pct": 16.75,
+  "avg_amount_fraud": 412.32,
+  "avg_amount_legit": 150.55,
+  "median_amount_fraud": 191.89,
+  "median_amount_legit": 74.96,
+  "international_fraud_rate_pct": 19.22,
+  "domestic_fraud_rate_pct": 5.23,
+  "new_device_fraud_rate_pct": 13.74,
+  "known_device_fraud_rate_pct": 5.69,
+  "late_night_fraud_rate_pct": 12.77,
+  "daytime_fraud_rate_pct": 6.52,
+  "top_risk_merchant": "Luxury Goods",
+  "top_risk_merchant_rate_pct": 18.67,
+  "top_risk_type": "Online",
+  "top_risk_type_rate_pct": 9.04,
+  "top_risk_country": "Russia",
+  "top_risk_country_rate_pct": 28.8,
+  "by_merchant_category": [
+    {
+      "merchant_category": "Luxury Goods",
+      "total": 557,
+      "fraud": 104,
+      "total_amount": 237977.17,
+      "fraud_rate": 18.67
+    },
+    {
+      "merchant_category": "Electronics",
+      "total": 1328,
+      "fraud": 212,
+      "total_amount": 418769.08,
+      "fraud_rate": 15.96
+    },
+    {
+      "merchant_category": "Crypto/Exchange",
+      "total": 594,
+      "fraud": 93,
+      "total_amount": 220671.88999999998,
+      "fraud_rate": 15.66
+    },
+    {
+      "merchant_category": "Gaming",
+      "total": 727,
+      "fraud": 54,
+      "total_amount": 70402.15,
+      "fraud_rate": 7.43
+    },
+    {
+      "merchant_category": "Travel",
+      "total": 1025,
+      "fraud": 69,
+      "total_amount": 331928.63,
+      "fraud_rate": 6.73
+    },
+    {
+      "merchant_category": "Healthcare",
+      "total": 986,
+      "fraud": 56,
+      "total_amount": 139110.21,
+      "fraud_rate": 5.68
+    },
+    {
+      "merchant_category": "Utilities",
+      "total": 1186,
+      "fraud": 52,
+      "total_amount": 132875.87,
+      "fraud_rate": 4.38
+    },
+    {
+      "merchant_category": "Fuel",
+      "total": 1330,
+      "fraud": 47,
+      "total_amount": 108892.36,
+      "fraud_rate": 3.53
+    },
+    {
+      "merchant_category": "Groceries",
+      "total": 2539,
+      "fraud": 88,
+      "total_amount": 241811.52,
+      "fraud_rate": 3.47
+    },
+    {
+      "merchant_category": "Dining",
+      "total": 1728,
+      "fraud": 46,
+      "total_amount": 119086.06999999999,
+      "fraud_rate": 2.66
+    }
+  ],
+  "by_transaction_type": [
+    {
+      "transaction_type": "Online",
+      "total": 3021,
+      "fraud": 273,
+      "avg_amount": 177.98,
+      "fraud_rate": 9.04
+    },
+    {
+      "transaction_type": "Wire Transfer",
+      "total": 830,
+      "fraud": 62,
+      "avg_amount": 149.91,
+      "fraud_rate": 7.47
+    },
+    {
+      "transaction_type": "UPI/Instant",
+      "total": 1436,
+      "fraud": 88,
+      "avg_amount": 165.36,
+      "fraud_rate": 6.13
+    },
+    {
+      "transaction_type": "Mobile App",
+      "total": 2128,
+      "fraud": 130,
+      "avg_amount": 161.42,
+      "fraud_rate": 6.11
+    },
+    {
+      "transaction_type": "POS",
+      "total": 3216,
+      "fraud": 191,
+      "avg_amount": 168.94,
+      "fraud_rate": 5.94
+    },
+    {
+      "transaction_type": "ATM",
+      "total": 1369,
+      "fraud": 77,
+      "avg_amount": 171.77,
+      "fraud_rate": 5.62
+    }
+  ],
+  "by_country": [
+    {
+      "country": "Russia",
+      "total": 184,
+      "fraud": 53,
+      "fraud_rate": 28.8
+    },
+    {
+      "country": "Brazil",
+      "total": 201,
+      "fraud": 41,
+      "fraud_rate": 20.4
+    },
+    {
+      "country": "Nigeria",
+      "total": 170,
+      "fraud": 34,
+      "fraud_rate": 20.0
+    },
+    {
+      "country": "Germany",
+      "total": 960,
+      "fraud": 73,
+      "fraud_rate": 7.6
+    },
+    {
+      "country": "UAE",
+      "total": 881,
+      "fraud": 56,
+      "fraud_rate": 6.36
+    },
+    {
+      "country": "USA",
+      "total": 2347,
+      "fraud": 140,
+      "fraud_rate": 5.97
+    },
+    {
+      "country": "India",
+      "total": 4717,
+      "fraud": 281,
+      "fraud_rate": 5.96
+    },
+    {
+      "country": "Singapore",
+      "total": 1032,
+      "fraud": 59,
+      "fraud_rate": 5.72
+    },
+    {
+      "country": "UK",
+      "total": 1508,
+      "fraud": 84,
+      "fraud_rate": 5.57
+    }
+  ]
+}
